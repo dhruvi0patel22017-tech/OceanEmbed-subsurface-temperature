@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+results/
+ocean_data.csv
+.ipynb_checkpoints/
+.DS_Store
